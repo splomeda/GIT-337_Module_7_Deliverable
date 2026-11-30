@@ -1,0 +1,73 @@
+:root {
+  --brand: #27354f;
+  --accent: #152139;
+  --focus: #ffe100;
+  --action: #3487da;
+  --border: #808080;
+  --ink: #dbdbdb;
+  --paper: #fff;
+  --surface: #0d192e;
+  --max: 70rem;
+  --space: 1rem;
+  --space-2: 0.25rem;
+  --radius: 0.5rem;
+
+  /* FONT SYSTEM */
+  --font-body: "Inter", sans-serif;
+  --font-display: "Oxanium", sans-serif;
+  --size-base: 1rem;
+  --size-h1: 2.5rem;
+  --size-h2: 2rem;
+  --size-h3: 1.25rem;
+  --title: 1.5rem;
+  --size-caption: 0.75rem;
+  --line-height-body: 1.6;
+  --font-weight: 700;
+  --font-heavy: 900;
+
+  /* SPACING AND SCALING */
+  --space-xxs: 0.15rem;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 0.75rem;
+  --space-mlg: 1.25rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-xxl: 3rem;
+
+  /* SIZING & MEASURE */
+  --measure: 68ch;
+  --measure-max-width: 1200px;
+
+  /* BORDER RADIUS */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-mlg: 0.75rem;
+  --radius-lg: 1rem;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background-color: green;
+  background-image: url("img/gridiron-football02.png");
+  background-repeat: no-repeat;
+  background-position: top center;
+  font:
+    1rem/1.5 Arial,
+    sans-serif;
+}
+.skip-link {
+  position: absolute;
+  top: -6rem;
+  left: 0.5rem;
+  z-index: 20;
+  padding: 0.75rem;
+  background: var(--paper);
+  color: var(--ink);
+}
+.skip-link:focus {
+  top: 0.5rem;
+}
