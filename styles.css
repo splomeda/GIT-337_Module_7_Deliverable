@@ -52,9 +52,9 @@ body {
   margin: 0;
   color: var(--ink);
   background-color: var(--surface);
-  font:
-    1rem/1.5 Arial,
-    sans-serif;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
 }
 .skip-link {
   position: absolute;
@@ -74,6 +74,9 @@ header {
   width: 100%;
   height: auto;
   background: radial-gradient(circle at top right, var(--action), var(--brand));
+  font-family: "Sora", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
 }
 .nav-wrap {
   display: flex;
@@ -87,19 +90,25 @@ nav {
   align-items: center;
   justify-content: center;
   font-size: var(--size-h3);
-  gap: var(--space-xl);
-  border: 3px dashed red;
+  gap: var(--space-xxl);
 }
 nav a {
   color: var(--paper);
   text-decoration: none;
+  transition: 0.3s;
+}
+nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 3px;
+  text-shadow: 0 0 8px rgba(245, 255, 221, 0.65);
 }
 .header-left {
   display: flex;
   width: 25%;
   height: 100px;
   align-items: center;
-  border: 1px dashed white;
+  padding-left: 50px;
 }
 .header-mid {
   display: flex;
@@ -107,18 +116,66 @@ nav a {
   height: 100px;
   align-items: center;
   justify-content: center;
-  border: 1px dashed white;
 }
 .header-right {
   display: flex;
   width: 25%;
   height: 100px;
   align-items: center;
-  border: 1px dashed white;
+  font-size: var(--size-h3);
+  gap: var(--space-sm);
+}
+.contact-btn {
+  display: flex;
+  width: 150px;
+  height: 50px;
+  border: 1px solid var(--paper);
+  border-radius: var(--radius-sm);
+  align-items: center;
+  justify-content: center;
+  color: var(--paper);
+  text-decoration: none;
+  transition: 0.3s;
+}
+.contact-btn:hover {
+  background-color: var(--paper);
+  border: 1px solid var(--paper);
+  color: var(--brand);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.28);
+}
+.register-btn {
+  display: flex;
+  width: 150px;
+  height: 50px;
+  background-color: var(--paper);
+  color: var(--brand);
+  border: 1px solid var(--paper);
+  border-radius: var(--radius-sm);
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.register-btn:hover {
+  background-color: var(--surface);
+  color: var(--action);
+  border: 1px solid var(--surface);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.28);
 }
 .hero {
   display: flex;
   width: 100%;
   height: 700px;
+}
+.hero-left {
+  display: flex;
+  width: 50%;
+  height: auto;
+  border: 1px dashed white;
+}
+.hero-right {
+  display: flex;
+  width: 50%;
+  height: auto;
   border: 1px dashed white;
 }
