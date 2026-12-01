@@ -73,7 +73,7 @@ header {
   flex-direction: column;
   width: 100%;
   height: auto;
-  background: radial-gradient(circle at top right, var(--action), var(--brand));
+  background: radial-gradient(circle at top right, var(--action), #205262);
   font-family: "Sora", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
@@ -110,6 +110,10 @@ nav a:hover {
   align-items: center;
   padding-left: 50px;
 }
+.header-left a {
+  color: var(--paper);
+  text-decoration: none;
+}
 .header-mid {
   display: flex;
   width: 50%;
@@ -123,7 +127,7 @@ nav a:hover {
   height: 100px;
   align-items: center;
   font-size: var(--size-h3);
-  gap: var(--space-sm);
+  gap: var(--space-md);
 }
 .contact-btn {
   display: flex;
@@ -169,13 +173,58 @@ nav a:hover {
 }
 .hero-left {
   display: flex;
-  width: 50%;
+  width: 60%;
   height: auto;
-  border: 1px dashed white;
+  align-items: center;
+  justify-content: right;
+}
+.hero-left-text-wrap {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  height: auto;
+  font-size: 2rem;
+  text-shadow: 0 0 50px #0b2027bf;
+}
+.hero-left-text-wrap h2,
+p {
+  padding: 0;
+  margin: 0;
+  margin-top: 5px;
+}
+.bookcase-button-wrap {
+  display: flex;
+  margin-top: var(--space-xl);
+  gap: var(--space-md);
+}
+.bookcase-btn {
+  display: flex;
+  width: 150px;
+  height: 50px;
+  border-radius: var(--radius-sm);
+  background-color: var(--surface);
+  color: var(--brand);
+  font-size: var(--size-h3);
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.bookcase-btn:hover {
+  background-color: var(--accent);
+  color: var(--brand);
 }
 .hero-right {
   display: flex;
-  width: 50%;
+  width: 40%;
   height: auto;
-  border: 1px dashed white;
+  justify-content: right;
+  align-items: center;
+}
+.hero-right img {
+  height: auto;
+  border-top-left-radius: var(--radius-md);
+  border-bottom-left-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 20px 50px #0b202775;
 }
