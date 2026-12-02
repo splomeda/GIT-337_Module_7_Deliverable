@@ -13,79 +13,84 @@
     />
   </head>
   <body>
-    <header>
-      <div class="nav-wrap">
-        <div class="header-left">
-          <h1>
-            <a href="index.html">myBook</a>
-          </h1>
-        </div>
-        <div class="header-mid">
-          <nav>
-            <a href="index.html">Home</a>
-            <a href="mybooks.html">Books</a>
-            <a href="#">Audiobooks</a>
-            <a href="community-forums.html">Community</a>
-            <a href="#">Contact</a>
-          </nav>
-        </div>
-        <div class="header-right">
-          <a href="login.html" class="contact-btn">Sign In</a>
-          <a href="register.html" class="register-btn">Register</a>
-        </div>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html"><h1>myBook</h1></a>
+      <nav aria-label="Primary navigation">
+        <button
+          class="menu-button"
+          type="button"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          hidden
+        >
+          ☰ Menu
+        </button>
+        <ul class="nav-list" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mybooks.html">Books</a></li>
+          <li><a href="#">Audiobooks</a></li>
+          <li><a href="community-forums.html">Community</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="login-register-wrap">
+        <a href="login.html" class="login-btn">Sign in</a>
+        <a href="register.html" class="login-btn">Register</a>
       </div>
-      <div class="hero-pages">
-        <div class="login-wrap">
-          <div class="login-heading">Welcome back!</div>
-          <div>Please sign in to your account</div>
-          <div class="login-input-wrap">
-            <label for="username" class="login-label">Username/Email</label>
-            <input
-              id="username"
-              type="text"
-              placeholder="Username or email"
-              class="login-input"
-            />
-            <label for="password" class="login-label">Password</label>
-            <input
-              id="password"
-              type="password"
-              placeholder="Password"
-              class="login-input"
-            />
-            <div class="consent-wrap">
-              <div class="remember-wrap">
-                <div class="left-remember">
-                  <input type="checkbox" id="remember-me" /><label
-                    for="remember-me"
-                    >Remember me</label
-                  >
-                </div>
-                <div class="right-forgot">
-                  <div>
-                    <a href="#">Forgot password?</a>
-                  </div>
+    </header>
+    <section class="hero-pages">
+      <div class="login-wrap">
+        <div class="login-heading">Welcome back!</div>
+        <div>Please sign in to your account</div>
+        <div class="login-input-wrap">
+          <label for="username" class="login-label">Username/Email</label>
+          <input
+            id="username"
+            type="text"
+            placeholder="Username or email"
+            class="login-input"
+          />
+          <label for="password" class="login-label">Password</label>
+          <input
+            id="password"
+            type="password"
+            placeholder="Password"
+            class="login-input"
+          />
+          <div class="consent-wrap">
+            <div class="remember-wrap">
+              <div class="left-remember">
+                <input type="checkbox" id="remember-me" /><label
+                  for="remember-me"
+                  >Remember me</label
+                >
+              </div>
+              <div class="right-forgot">
+                <div>
+                  <a href="#">Forgot password?</a>
                 </div>
               </div>
             </div>
-            <a href="#" class="sign-in-btn">Sign in</a>
-            <div class="login-hr">
-              <div class="login-hr-left"></div>
-              <div class="login-hr-mid">or continue with</div>
-              <div class="login-hr-right"></div>
-            </div>
-            <a href="#" class="google-login">
-              <img
-                src="img/google-logo-login.png"
-                alt="google logo log in with google"
-                width="20"
-              />
-              Sign in with Google</a
-            >
           </div>
+          <a href="#" class="sign-in-btn">Sign in</a>
+          <div class="login-hr">
+            <div class="login-hr-left"></div>
+            <div class="login-hr-mid">or continue with</div>
+            <div class="login-hr-right"></div>
+          </div>
+          <a href="#" class="google-login">
+            <img
+              src="img/google-logo-login.png"
+              alt="google logo log in with google"
+              width="20"
+            />
+            Sign in with Google</a
+          >
         </div>
       </div>
-    </header>
+    </section>
+
     <a href="#" class="contact-tag">Contact</a>
 
     <footer>
