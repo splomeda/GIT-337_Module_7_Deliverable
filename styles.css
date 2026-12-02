@@ -1,7 +1,7 @@
 :root {
   --brand: #40798c;
   --accent: #f6f1d1;
-  --focus: #f6f1d1;
+  --focus: #ffe100;
   --action: #70a9a1;
   --border: #cfd7c7;
   --ink: #f6f1d1;
@@ -438,6 +438,30 @@ th {
   justify-content: center;
   align-items: center;
 }
+.svg-wrap {
+  display: block;
+  width: 620px;
+  height: 400px;
+  box-shadow: var(--shadow);
+}
+/*--|| SECTION 5 --------------------------*/
+.section05 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  background: var(--background-dark);
+  padding-top: 100px;
+  padding-bottom: 100px;
+  justify-content: center;
+  align-items: center;
+}
+.section05 h2 {
+  font-size: var(--size-h2);
+}
+.section05 a {
+  color: var(--paper);
+}
 /*--|| FORUM TABLE ----------------------*/
 .forum-table-wrap {
   display: flex;
@@ -830,6 +854,7 @@ footer {
   height: 30px;
   margin-top: 50px;
   justify-content: center;
+  text-align: center;
 }
 .footer-top-right {
   display: flex;
@@ -838,6 +863,9 @@ footer {
   height: 400px;
   padding-left: 100px;
   padding-top: 70px;
+}
+.fieldset-news {
+  border: 0;
 }
 .news-input {
   display: flex;
@@ -908,4 +936,37 @@ a.news-btn:hover {
   align-items: center;
   border-radius: 50%;
   border: 1px solid white;
+}
+.contact-tag {
+  display: none;
+}
+
+/*--|| DESKTOP ---------------------*/
+@media (min-width: 80rem) {
+  .contact-tag {
+    position: fixed;
+    display: flex;
+    background-color: var(--focus);
+    top: 700px;
+    right: 0;
+    width: 35px;
+    height: 85px;
+    writing-mode: vertical-rl; /* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-orientation */
+    text-orientation: mixed;
+    padding: var(--space-xs);
+    font-weight: var(--font-weight);
+    text-decoration: none;
+    border-bottom-left-radius: var(--radius-md);
+    border-top-left-radius: var(--radius-md);
+    color: var(--surface);
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+  }
+  .contact-tag:hover {
+    background-color: #fff200;
+    color: var(--dark);
+    cursor: pointer;
+    box-shadow: 0 0 8px rgb(255, 247, 0, 0.5);
+  }
 }
