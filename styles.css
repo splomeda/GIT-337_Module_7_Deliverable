@@ -44,6 +44,20 @@
   --radius-md: 0.5rem;
   --radius-mlg: 0.75rem;
   --radius-lg: 1rem;
+
+  /* EFFECTS */
+  --background-light: radial-gradient(
+    circle at top right,
+    var(--action),
+    #205262
+  );
+  --background-dark: radial-gradient(
+    circle at top right,
+    #205262,
+    var(--surface)
+  );
+  --shadow: 0 20px 50px #0b202775;
+  --glow: 0 0 8px rgba(245, 255, 221, 0.65);
 }
 * {
   box-sizing: border-box;
@@ -74,7 +88,7 @@ header {
   flex-direction: column;
   width: 100%;
   height: auto;
-  background: radial-gradient(circle at top right, var(--action), #205262);
+  background: var(--background-light);
   font-family: "Sora", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
@@ -102,7 +116,7 @@ nav a:hover {
   text-decoration: underline;
   text-underline-offset: 6px;
   text-decoration-thickness: 3px;
-  text-shadow: 0 0 8px rgba(245, 255, 221, 0.65);
+  text-shadow: var(--glow);
 }
 .header-left {
   display: flex;
@@ -172,6 +186,7 @@ nav a:hover {
   display: flex;
   width: 100%;
   height: 700px;
+  justify-content: center;
 }
 .hero-left {
   display: flex;
@@ -216,6 +231,9 @@ p {
   background-color: var(--accent);
   color: var(--brand);
 }
+.bookcase-btn:active {
+  transform: scale(0.97);
+}
 .hero-right {
   display: flex;
   width: 40%;
@@ -228,7 +246,7 @@ p {
   border-top-left-radius: var(--radius-md);
   border-bottom-left-radius: var(--radius-md);
   overflow: hidden;
-  box-shadow: 0 20px 50px #0b202775;
+  box-shadow: var(--shadow);
 }
 /*--|| SECTION 1 --------------------------*/
 .section01 {
@@ -271,6 +289,12 @@ p {
   transition: 0.3s;
   background-image: url("img/book-genre-fantasy.png");
   overflow: hidden;
+}
+.card:hover {
+  transform: scale(1.04);
+}
+.card:active {
+  transform: scale(1.02);
 }
 .genre-coverart {
   position: absolute;
@@ -384,8 +408,170 @@ p {
 .trending-table tr:hover {
   background-color: var(--focus);
 }
+/*--|| LOGIN ----------------------------*/
+.login-wrap {
+  display: flex;
+  flex-direction: column;
+  width: 450px;
+  height: 600px;
+  background-color: var(--surface);
+  border-radius: var(--radius-md);
+  background: var(--background-dark);
+  box-shadow: var(--shadow);
+  margin-top: var(--space-xl);
+  padding: var(--space-mlg);
+  color: var(--action);
+}
+.login-heading {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  border-bottom: 1px solid var(--brand);
+  align-items: center;
+  margin-bottom: var(--space-mlg);
+  font-weight: var(--font-weight);
+}
+.login-input-wrap {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-mlg);
+}
+.login-input {
+  display: flex;
+  width: 300px;
+  height: 50px;
+  background-color: var(--surface);
+  border: 1px solid var(--brand);
+  border-radius: var(--radius-sm);
+  padding: var(--space-md);
+  color: var(--action);
+}
+.login-label {
+  display: flex;
+  width: 80%;
+  font-size: var(--size-caption);
+  font-weight: var(--font-weight);
+}
+.remember-wrap {
+  display: flex;
+  width: 80%;
+  height: auto;
+  font-size: var(--size-caption);
+}
+.left-remember {
+  display: flex;
+  width: 50%;
+  align-items: center;
+}
+.right-forgot {
+  display: flex;
+  width: 50%;
+  align-items: center;
+  justify-content: right;
+}
+.right-forgot a {
+  color: var(--action);
+  text-decoration: none;
+}
+.sign-in-btn {
+  display: flex;
+  width: 300px;
+  height: 50px;
+  background-color: var(--brand);
+  border-radius: var(--radius-md);
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+  color: var(--surface);
+  text-decoration: none;
+  font-weight: var(--font-weight);
+  transition: 0.3s;
+}
+.sign-in-btn:hover {
+  background: none;
+  background-color: var(--action);
+}
+.login-hr {
+  display: flex;
+  width: 80%;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+.login-hr-left {
+  display: block;
+  width: 25%;
+  height: 1px;
+  background-color: var(--brand);
+}
+.login-hr-mid {
+  padding-bottom: 2px;
+  margin-left: 5px;
+  margin-right: 5px;
+  font-size: var(--size-caption);
+}
+.login-hr-right {
+  display: block;
+  width: 25%;
+  height: 1px;
+  background-color: var(--brand);
+}
+.google-login {
+  display: flex;
+  width: 300px;
+  height: 50px;
+  background-color: var(--surface);
+  border-radius: var(--radius-md);
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+  color: var(--brand);
+  text-decoration: none;
+  font-weight: var(--font-weight);
+  transition: 0.3s;
+  gap: var(--space-md);
+}
+.google-login:hover {
+  background-color: #003648;
+}
+/*--|| BOOKS ----------------------------*/
+
+.bookcase {
+  display: block;
+  width: 100%;
+  height: auto;
+  background-color: #242424;
+  padding: 10px;
+}
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: var(--space-md);
+}
+.book {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  align-items: center;
+  justify-content: center;
+  background: var(--background-dark);
+  border-radius: var(--radius-sm);
+  transition: 0.3s;
+}
+.book:hover {
+  transform: scale(1.08);
+  cursor: pointer;
+  box-shadow: var(--glow);
+}
 /*--|| FOOTER ---------------------------*/
-/*--FOOTER-----------------------*/
 footer {
   display: flex;
   flex-direction: column;
@@ -427,7 +613,6 @@ footer {
   justify-content: center;
   font-size: var(--size-h1);
   font-weight: var(--font-weight);
-  border: 1px dashed white;
 }
 .footer-top-left-logo a {
   color: var(--paper);
@@ -567,28 +752,17 @@ a.news-btn:hover {
   height: auto;
   justify-content: center;
   align-items: center;
+  gap: 20px;
 }
-.partner1 {
-  display: flex;
-  width: 250px;
-  height: 49px;
-  justify-content: center;
-}
-.partner2 {
-  display: flex;
-  width: 200px;
-  height: 49px;
-  justify-content: center;
-}
-.partner3 {
-  display: flex;
-  width: 250px;
-  height: 49px;
-  justify-content: center;
-}
+.partner1,
+.partner2,
+.partner3,
 .partner4 {
   display: flex;
   width: 250px;
-  height: 49px;
+  height: 50px;
   justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: 1px solid white;
 }
