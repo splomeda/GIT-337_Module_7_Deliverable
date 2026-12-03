@@ -303,7 +303,7 @@ p {
   border-radius: var(--radius-md);
   padding-bottom: var(--space-xl);
   transition: 0.3s;
-  background-image: url("img/book-genre-fantasy.png");
+  background-image: url("img/book-genre-fantasy.png"); /* Fallback image */
   overflow: hidden;
 }
 .card:hover {

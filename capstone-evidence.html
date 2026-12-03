@@ -35,9 +35,16 @@
           <dt>Pages</dt>
           <dd>
             <ul>
-              <li>Home</li>
-              - Sections: Hero section, Top Genres this Month, New this Month,
-              Trending Now
+              <li>
+                Home
+                <ul>
+                  <li>
+                    Sections: Hero section, Top Genres this Month, New this
+                    Month, Trending Now
+                  </li>
+                </ul>
+              </li>
+
               <li>My Books</li>
               <li>Register</li>
               <li>Log in</li>
@@ -59,7 +66,221 @@
             >
           </dd>
           <dt>Code defense</dt>
-          <dd>[URL or live-defense statement]</dd>
+          <dd>
+            <p>
+              1. For the
+              <a
+                href="https://splomeda.github.io/GIT-337_Module_7_Deliverable/login.html"
+                target="_blank"
+              >
+                <strong>login page</strong></a
+              >
+              I added a form with required inputs that turn red if nothing is
+              entered or if the incorrect format is entered (email), and, the
+              input fields will turn green if the correct format or data type is
+              entered.
+            </p>
+            <p><u>Code</u></p>
+            <img
+              src="img/error-system-code-html.png"
+              alt="screenshot of login form html code"
+              width="531"
+            /><br />
+            <img
+              src="img/error-system-code-css.png"
+              alt="screenshot of login form error system css"
+              width="775"
+            />
+            <p><u>Evidence</u></p>
+            <ul>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:user-invalid"
+                  target="_blank"
+                  >MDN: <code>:user-invalid</code> CSS pseudo-class</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:user-valid"
+                  target="_blank"
+                >
+                  MDN: <code>:user-valid</code> CSS pseudo-class
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-classes#input_pseudo-classes"
+                  target="_blank"
+                >
+                  MDN: Pseudo-classes - Input pseudo-classes
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms"
+                  target="_blank"
+                >
+                  MDN: Web forms
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Styling_web_forms"
+                  target="_blank"
+                >
+                  MDN: Styling web forms
+                </a>
+              </li>
+            </ul>
+
+            <p><u>Result</u></p>
+            <div class="login-error-code-defense-grid">
+              <div>
+                <img
+                  src="img/login-error-before.png"
+                  alt="screenshot of login element"
+                  width="389"
+                />
+              </div>
+              <div class="arrow">➜</div>
+              <div>
+                <img
+                  src="img/login-error-after.png"
+                  alt="screenshot of login element with error fields"
+                  width="383"
+                />
+              </div>
+            </div>
+            <img
+              src="img/login-error-green.png"
+              alt="login element with correct field data"
+              width="383"
+            />
+
+            <p>
+              2. For the
+              <a
+                href="https://splomeda.github.io/GIT-337_Module_7_Deliverable/index.html#top-genres"
+                target="_blank"
+              >
+                <strong>Genre cards</strong></a
+              >
+              <code>.card</code>, I used two rows of 3 cards each to display
+              fictional book genres. The rows were made using flexbox parent
+              containers. The cards are arranged from left to right. On hover,
+              the cards grow in size and then shrink in size when clicked with
+              the mouse. This creates a very responsive feel to the cards. To
+              achieve this effect, I used
+              <code>transform: scale(1.04);</code> on hover and
+              <code>transform: scale(1.02);</code> on active.
+            </p>
+
+            <p><u>Code</u></p>
+            <img
+              src="img/card-transform-code.png"
+              alt="screenshot of card element css"
+              width="345"
+            />
+            <p><u>Evidence</u></p>
+            <ul>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox"
+                  target="_blank"
+                  >MDN: Flexbox</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transforms/Using"
+                  target="_blank"
+                >
+                  Using CSS transforms
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transforms"
+                  target="_blank"
+                >
+                  CSS transforms
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/scale"
+                  target="_blank"
+                >
+                  <code>scale()</code> CSS function
+                </a>
+              </li>
+            </ul>
+            <p><u>Result</u></p>
+            <img
+              src="img/card-transform-result.png"
+              alt="screenshot of card transform in action"
+              width="741"
+            />
+
+            <p>
+              3. I also added a gradient effect to the cards on hover with the
+              mouse. To do this, I created an overlay div positioned absolutely
+              over the card element. The overlay contains a linear gradient that
+              goes from a solid color to transparent, the transparency starting
+              at 50px in.
+            </p>
+            <p><u>Code</u></p>
+            <img
+              src="img/card-overlay-code.png"
+              alt="screenshot of card overlay css"
+              width="694"
+            />
+            <p><u>Evidence</u></p>
+            <ul>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning#absolute_positioning"
+                  target="_blank"
+                  >MDN: Positioning - Absolute positioning</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Images/Using_gradients#using_linear_gradients"
+                  target="_blank"
+                >
+                  MDN: Using CSS gradients - Using linear gradients
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Images/Using_gradients#positioning_color_stops"
+                  target="_blank"
+                >
+                  MDN: Using CSS gradients - Positioning color stops
+                </a>
+              </li>
+            </ul>
+            <p><u>Result</u></p>
+            <div class="card-overlay-code-defense-grid">
+              <div>
+                <img
+                  src="img/card-overlay-gradient-before.png"
+                  alt="card overlay gradient inactive"
+                  width="254"
+                />
+              </div>
+              <div class="arrow">➜</div>
+              <div>
+                <img
+                  src="img/card-overlay-gradient-after.png"
+                  alt="card overlay gradient active"
+                  width="258"
+                />
+              </div>
+            </div>
+          </dd>
         </dl>
       </section>
       <section>
