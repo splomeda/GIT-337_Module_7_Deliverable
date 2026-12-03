@@ -767,6 +767,142 @@ tr {
   cursor: pointer;
   box-shadow: var(--glow);
 }
+.audiobook {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  align-items: center;
+  justify-content: center;
+  background: var(--background-dark);
+  border-radius: var(--radius-sm);
+  transition: 0.3s;
+}
+.audiobook:hover {
+  transform: scale(1.08);
+  cursor: pointer;
+  box-shadow: var(--glow);
+}
+/*--|| CONTACT --------------------------*/
+.contact-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+}
+.contact-heading {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  font-size: var(--size-h2);
+  justify-content: center;
+  align-items: center;
+  font-weight: var(--font-weight);
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+.contact-card-wrap {
+  display: flex;
+  width: 100%;
+  height: auto;
+  max-width: 800px;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-mlg);
+  margin-bottom: var(--space-mlg);
+}
+.contact-card {
+  display: flex;
+  width: 200px;
+  height: 200px;
+  border-radius: var(--radius-lg);
+  background: var(--background-dark);
+  box-shadow: var(--shadow);
+  align-items: center;
+  justify-content: center;
+  color: var(--action);
+  font-weight: var(--font-weight);
+}
+.contact-card:hover {
+  background: var(--background-light);
+  cursor: pointer;
+  border: 3px solid dodgerblue;
+  color: var(--paper);
+  font-weight: var(--font-weight);
+  transition: 0.3s;
+}
+.contact-card:active {
+  transform: scale(0.97);
+}
+.faq-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 800px;
+  height: auto;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+.faq-heading {
+  display: flex;
+  width: 100%;
+  height: auto;
+  align-items: center;
+  background-color: rgb(255, 255, 255, 0.2);
+  border-radius: var(--radius-mlg);
+  font-size: var(--size-base);
+  padding: 10px;
+}
+.faq-paragraph {
+  font-weight: normal;
+  padding: 10px;
+  font-size: var(--size-base);
+}
+.ticket {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  height: auto;
+  background: var(--background-dark);
+  border: none;
+  box-shadow: var(--shadow);
+  padding: var(--space-xl);
+  border-radius: var(--radius-mlg);
+  font-size: 0.75rem;
+}
+.ticket-input {
+  padding: var(--space-md);
+  border-radius: var(--radius-sm);
+  border: none;
+  margin-top: var(--space-xs);
+  margin-bottom: var(--space-sm);
+}
+.ticket-textarea {
+  height: 125px;
+}
+.ticket-btn {
+  display: flex;
+  width: 300px;
+  height: 50px;
+  background-color: var(--brand);
+  border-radius: var(--radius-md);
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+  color: var(--surface);
+  text-decoration: none;
+  font-weight: var(--font-weight);
+  transition: 0.3s;
+  border: none;
+  margin-top: var(--space-md);
+}
+.ticket-btn:hover {
+  background-color: var(--action);
+  cursor: pointer;
+}
 
 /*--|| FOOTER ---------------------------*/
 footer {
