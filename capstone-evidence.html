@@ -206,6 +206,15 @@
               <td>Adapt</td>
             </tr>
             <tr>
+              <td>Card zoom</td>
+              <td>
+                Home page / Transform scale enlarge card (genre elements) on
+                hover / <code>index.html</code>
+              </td>
+              <td>Signals to user that these are action buttons.</td>
+              <td>Adapt</td>
+            </tr>
+            <tr>
               <td>Testing</td>
               <td>[Page/component/file]</td>
               <td>[Why it belongs]</td>
@@ -228,13 +237,19 @@
       <section>
         <h2>3. Focused Release Check</h2>
         <ul>
-          <li>HTML and CSS validation: [result]</li>
-          <li>Published links and assets: [result]</li>
-          <li>320 CSS pixels and 200% zoom: [result]</li>
-          <li>Keyboard and visible focus: [result]</li>
+          <li>HTML and CSS validation: Passed</li>
+          <li>Published links and assets: Passed</li>
+          <li>320 CSS pixels and 200% zoom: Passed</li>
+          <li>Keyboard and visible focus: Passed</li>
           <li>Form labels, constraints, errors, and recovery: [result]</li>
           <li>Reduced motion and JavaScript unavailable: [result]</li>
-          <li>Two current browsers: [result]</li>
+          <li>
+            Two current browsers:
+            <ul>
+              <li>Chrome: Passed</li>
+              <li>Firefox: Passed</li>
+            </ul>
+          </li>
         </ul>
       </section>
       <section>
@@ -250,14 +265,58 @@
           </thead>
           <tbody>
             <tr>
-              <td>[What happened and under which condition]</td>
-              <td>[Affected content, task, or user]</td>
-              <td>[What changed]</td>
-              <td>[Repeated condition and observed result]</td>
+              <td>
+                Menu button was moving down on the page when toggled open in
+                mobile view/small screens.
+              </td>
+              <td>Unprofessional look.</td>
+              <td>
+                Changed display property of <code>.site-header nav</code> from
+                <code>display: flex;</code> to <code>display: contents;</code>
+              </td>
+              <td>
+                Retested at 320 pixels. Button now sits on the same row as the
+                brand/logo and doesn't move when toggled open.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                Forum tables compacted and unreadable and search bar is
+                off-center.
+              </td>
+              <td>
+                Forum tables unreadable; can't see the forum titles or topics.
+              </td>
+              <td>
+                Changed table elements (thead, tbody, th, tr, td) to
+                <code>display:block;</code> and <code>width:100%;</code>. For
+                the search bar, I changed the parent container to
+                <code>flex-direction:column;</code> and <code>width:100%;</code>
+              </td>
+              <td>
+                Retested at 320 pixels and all elements were positioned
+                correctly with all contents readable.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                Subscribe section was off-center when in mobile view at 320
+                pixels.
+              </td>
+              <td>Looks unprofessional.</td>
+              <td>
+                It is centered on the other pages because I had wrapped it in a
+                fieldset with <code>align-items:center;</code>. The issue on the
+                home page was that I had forgotten to wrap the element in the
+                fieldset like was done on the other pages.
+              </td>
+              <td>
+                Retested at 320 pixels and the subscribe element is now centered
+                horizontally on the page.
+              </td>
             </tr>
           </tbody>
         </table>
-        <p>Add two more rows.</p>
       </section>
       <section>
         <h2>5. Screenshots</h2>
@@ -265,6 +324,45 @@
           [Insert two or three labeled screenshots. Connect each screenshot to a
           requirement, test, or repair.]
         </p>
+        <p><strong>Subscribe element off-center</strong></p>
+        <p><u>Before repair</u></p>
+        <img
+          src="img/subscribe-element-offcenter.png"
+          alt="subscribe element offcenter before repair"
+          width="316"
+        />
+        <p><u>After repair</u></p>
+        <img
+          src="img/subscribe-element-repaired.png"
+          alt="subscribe element offcenter after repair"
+          width="317"
+        />
+        <p><strong>Squished forum table and search bar off-center</strong></p>
+        <p><u>Before repair</u></p>
+        <img
+          src="img/forum-before-repair.png"
+          alt="forum table before repair"
+          width="317"
+        />
+        <p><u>After repair</u></p>
+        <img
+          src="img/forum-after-repair.png"
+          alt="forum table after repair"
+          width="316"
+        />
+        <p><strong>Menu button mis-aligned</strong></p>
+        <p><u>Before repair</u></p>
+        <img
+          src="img/menu-button-before-repair.png"
+          alt="mis-aligned menu button before repair"
+          width="316"
+        />
+        <p><u>After repair</u></p>
+        <img
+          src="img/menu-button-after-repair.png"
+          alt="mis-aligned menu button after repair"
+          width="316"
+        />
       </section>
       <section>
         <h2>6. Sources, Assets, and AI</h2>
