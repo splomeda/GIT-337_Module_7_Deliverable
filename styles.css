@@ -8,6 +8,11 @@
   --paper: #fff;
   --surface: #0b2027;
   --dark: #0d0d0d;
+  --color-error: red;
+  --color-error-bg: #ffdddd;
+  --color-valid: green;
+  --color-disabled: gray;
+  --color-muted: #5c6670;
   --max: 70rem;
   --space: 1rem;
   --space-2: 0.25rem;
@@ -324,7 +329,7 @@ p {
 }
 .card-overlay:hover {
   cursor: pointer;
-  background: linear-gradient(to top, #135065 0, #135065 115px, transparent);
+  background: linear-gradient(to top, #135065 0, #135065 50px, transparent);
 }
 .genre-label {
   position: absolute;
@@ -421,7 +426,8 @@ th {
   color: var(--surface);
 }
 .trending-table tr:hover {
-  background-color: var(--focus);
+  background: var(--dark);
+  color: var(--action);
 }
 /*--|| SECTION 4 --------------------------*/
 .section04 {
@@ -566,7 +572,8 @@ tr {
   color: var(--surface);
 }
 .forum-table tr:hover {
-  background-color: var(--focus);
+  background: var(--dark);
+  color: var(--action);
 }
 /*--|| LOGIN ----------------------------*/
 .login-wrap {
@@ -946,6 +953,21 @@ a.news-btn:hover {
   }
 }
 
+/*--|| ERROR SYSTEM ---------------*/
+input:user-invalid {
+  /* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:user-invalid */
+  border: 3px solid var(--color-error) !important;
+  background-color: var(--color-error-bg);
+}
+input:user-valid {
+  border: 3px solid var(--color-valid) !important;
+}
+input:disabled {
+  border: 2px solid var(--color-disabled) !important;
+  background-color: var(--color-border-light);
+  cursor: not-allowed;
+}
+
 /*--|| MOBILE ---------------------*/
 @media (max-width: 75rem) {
   .site-header {
@@ -1264,5 +1286,26 @@ a.news-btn:hover {
   .hero-left-text-wrap {
     margin-right: 0;
     align-items: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card:hover {
+    transform: none;
+  }
+  .card:active {
+    transform: none;
+  }
+  .card-overlay:hover {
+    background: none;
+  }
+  .login-btn:active {
+    transform: none;
+  }
+  .bookcase-btn:active {
+    transform: none;
+  }
+  .book:hover {
+    transform: none;
+    box-shadow: none;
   }
 }
