@@ -668,10 +668,12 @@ tr {
   text-decoration: none;
   font-weight: var(--font-weight);
   transition: 0.3s;
+  border: none;
 }
 .sign-in-btn:hover {
   background: none;
   background-color: var(--action);
+  cursor: pointer;
 }
 .login-hr {
   display: flex;
@@ -859,7 +861,7 @@ footer {
   height: 46px;
   color: var(--brand);
   margin-bottom: 0;
-  padding-left: 10px;
+  padding-left: 0;
 }
 .top-mid-copyright {
   display: flex;
@@ -877,12 +879,24 @@ footer {
   height: 400px;
   padding-left: 50px;
   padding-top: 70px;
+  justify-content: center;
 }
 .fieldset-news {
   display: flex;
+  width: auto;
   flex-direction: column;
   align-items: center;
+  color: var(--paper);
+  padding-left: var(--space-md);
+  margin-bottom: var(--space-mlg);
   border: 0;
+}
+.news-label-wrap {
+  display: flex;
+  width: 100%;
+  font-size: 0.75rem;
+  padding-left: 15px;
+  margin-top: 5px;
 }
 .news-input {
   display: flex;
@@ -916,6 +930,9 @@ a.news-btn {
 a.news-btn:hover {
   background-color: var(--action);
   color: #fff;
+  cursor: pointer;
+}
+.news-btn:hover {
   cursor: pointer;
 }
 

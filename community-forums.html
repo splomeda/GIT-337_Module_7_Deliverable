@@ -271,19 +271,43 @@
             </div>
           </div>
           <div class="footer-top-right">
-            <fieldset class="fieldset-news">
-              <legend class="footer-links-heading-sub">
-                <h3>Newsletter</h3>
-              </legend>
-              <input type="text" class="news-input" placeholder="Name" />
-              <input
-                type="text"
-                class="news-input"
-                placeholder="Phone Number (Optional)"
-              />
-              <input type="text" class="news-input" placeholder="Email" />
-              <a href="#" class="news-btn">Subscribe</a>
-            </fieldset>
+            <form>
+              <fieldset class="fieldset-news">
+                <legend class="footer-links-heading-sub">
+                  <h3>Newsletter</h3>
+                </legend>
+                <div class="news-label-wrap">
+                  <label for="name">Name*</label>
+                </div>
+                <input
+                  id="name"
+                  type="text"
+                  class="news-input"
+                  placeholder="Name"
+                  required
+                />
+                <div class="news-label-wrap">
+                  <label for="phone">Phone</label>
+                </div>
+                <input
+                  id="phone"
+                  type="tel"
+                  class="news-input"
+                  placeholder="Phone Number (Optional)"
+                />
+                <div class="news-label-wrap">
+                  <label for="email">Email*</label>
+                </div>
+                <input
+                  id="email"
+                  type="email"
+                  class="news-input"
+                  placeholder="Email"
+                  required
+                />
+                <button type="submit" class="news-btn">Subscribe</button>
+              </fieldset>
+            </form>
           </div>
         </div>
       </div>

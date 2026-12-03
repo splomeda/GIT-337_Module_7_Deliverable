@@ -76,9 +76,16 @@
           <tbody>
             <tr>
               <td>Semantic structure</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
+              <td>
+                <code>header</code>, <code>nav</code>, <code>main</code>,
+                <code>section</code>, <code>footer</code> on every page that
+                requires it.
+              </td>
+              <td>
+                HTML elements that describe meaning and purpose; not just
+                generic <code>div</code> elements.
+              </td>
+              <td>Adapt</td>
             </tr>
             <tr>
               <td>Design system</td>
@@ -212,19 +219,30 @@
                 hover / <code>index.html</code>
               </td>
               <td>Signals to user that these are action buttons.</td>
-              <td>Adapt</td>
+              <td>New</td>
             </tr>
             <tr>
               <td>Testing</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
+              <td>
+                Every page and component/button/link tested at 320px, 768px,
+                1280px, and 200% zoom.
+              </td>
+              <td>
+                Testing is essential to ensure a properly function website.
+              </td>
+              <td>New</td>
             </tr>
             <tr>
               <td>Documentation</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
+              <td>
+                MDN documentation links provided for every technique and
+                component.
+              </td>
+              <td>
+                Documentation is essential for building a properly functioning
+                website.
+              </td>
+              <td>New</td>
             </tr>
           </tbody>
         </table>
@@ -237,17 +255,22 @@
       <section>
         <h2>3. Focused Release Check</h2>
         <ul>
-          <li>HTML and CSS validation: Passed</li>
-          <li>Published links and assets: Passed</li>
-          <li>320 CSS pixels and 200% zoom: Passed</li>
-          <li>Keyboard and visible focus: Passed</li>
-          <li>Form labels, constraints, errors, and recovery: [result]</li>
-          <li>Reduced motion and JavaScript unavailable: [result]</li>
+          <li>HTML and CSS validation: <strong>Passed</strong>></li>
+          <li>Published links and assets: <strong>Passed</strong></li>
+          <li>320 CSS pixels and 200% zoom: <strong>Passed</strong></li>
+          <li>Keyboard and visible focus: <strong>Passed</strong></li>
+          <li>
+            Form labels, constraints, errors, and recovery:
+            <strong>Passed</strong>
+          </li>
+          <li>
+            Reduced motion and JavaScript unavailable: <strong>Passed</strong>
+          </li>
           <li>
             Two current browsers:
             <ul>
-              <li>Chrome: Passed</li>
-              <li>Firefox: Passed</li>
+              <li>Chrome: <strong>Passed</strong></li>
+              <li>Firefox: <strong>Passed</strong></li>
             </ul>
           </li>
         </ul>
@@ -320,10 +343,7 @@
       </section>
       <section>
         <h2>5. Screenshots</h2>
-        <p>
-          [Insert two or three labeled screenshots. Connect each screenshot to a
-          requirement, test, or repair.]
-        </p>
+
         <p><strong>Subscribe element off-center</strong></p>
         <p><u>Before repair</u></p>
         <img
@@ -948,6 +968,14 @@
               Publishing your website
             </a>
           </li>
+          <li>
+            <a
+              href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:user-invalid"
+              target="_blank"
+            >
+              <code>:user-invalid</code> CSS pseudo-class
+            </a>
+          </li>
         </ul>
         <p>
           <strong>Assets and licenses:</strong>
@@ -1029,13 +1057,14 @@
           <li>
             Asked Gemini "can you tell me why the menu button doesn't stay
             anchored at the top when it is toggled open?" I could not figure
-            this one out. Gemini said to change display to display: contents.
-            <br />-
+            this one out. Gemini said to change <code>display: flex;</code> to
+            <code>display: contents;</code> on the parent container. <br />-
             <a
               href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/display#display_contents"
               >MDN source</a
             >
-            <br />- Outcome: used <code>display:contents;</code> for Menu button
+            <br />- Outcome: used <code>display:contents;</code> for parent
+            container of the Menu button.
           </li>
         </ol>
       </section>

@@ -44,7 +44,7 @@
       <div class="login-wrap">
         <div class="login-heading">Welcome!</div>
         <div>Please register your account</div>
-        <div class="login-input-wrap">
+        <form class="login-input-wrap">
           <label for="username" class="login-label">Username</label>
           <input
             id="username"
@@ -52,23 +52,25 @@
             placeholder="Username"
             class="login-input"
           />
-          <label for="email" class="login-label">Email</label>
+          <label for="email" class="login-label">Email*</label>
           <input
             id="email"
             type="email"
             placeholder="you@example.com"
             class="login-input"
+            required
           />
           <label for="name" class="login-label">Name</label>
           <input id="name" type="text" placeholder="Name" class="login-input" />
           <label for="phone" class="login-label">Phone number</label>
           <input type="tel" placeholder="###-###-####" class="login-input" />
-          <label for="password" class="login-label">Password</label>
+          <label for="password" class="login-label">Password*</label>
           <input
             id="password"
             type="password"
             placeholder="Password"
             class="login-input"
+            required
           />
           <div class="consent-wrap">
             <div class="remember-wrap">
@@ -83,7 +85,8 @@
               </label>
             </div>
           </div>
-          <a href="#" class="sign-in-btn">Register</a>
+          <button type="submit" class="sign-in-btn">Register</button>
+
           <div class="login-hr">
             <div class="login-hr-left"></div>
             <div class="login-hr-mid">or continue with</div>
@@ -97,7 +100,7 @@
             />
             Sign up with Google</a
           >
-        </div>
+        </form>
       </div>
     </section>
 
@@ -148,19 +151,43 @@
             </div>
           </div>
           <div class="footer-top-right">
-            <fieldset class="fieldset-news">
-              <legend class="footer-links-heading-sub">
-                <h3>Newsletter</h3>
-              </legend>
-              <input type="text" class="news-input" placeholder="Name" />
-              <input
-                type="text"
-                class="news-input"
-                placeholder="Phone Number (Optional)"
-              />
-              <input type="text" class="news-input" placeholder="Email" />
-              <a href="#" class="news-btn">Subscribe</a>
-            </fieldset>
+            <form>
+              <fieldset class="fieldset-news">
+                <legend class="footer-links-heading-sub">
+                  <h3>Newsletter</h3>
+                </legend>
+                <div class="news-label-wrap">
+                  <label for="name">Name*</label>
+                </div>
+                <input
+                  id="name"
+                  type="text"
+                  class="news-input"
+                  placeholder="Name"
+                  required
+                />
+                <div class="news-label-wrap">
+                  <label for="phone">Phone</label>
+                </div>
+                <input
+                  id="phone"
+                  type="tel"
+                  class="news-input"
+                  placeholder="Phone Number (Optional)"
+                />
+                <div class="news-label-wrap">
+                  <label for="email">Email*</label>
+                </div>
+                <input
+                  id="email"
+                  type="email"
+                  class="news-input"
+                  placeholder="Email"
+                  required
+                />
+                <button type="submit" class="news-btn">Subscribe</button>
+              </fieldset>
+            </form>
           </div>
         </div>
       </div>
