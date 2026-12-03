@@ -816,6 +816,7 @@ tr {
 }
 .contact-card {
   display: flex;
+  flex-direction: column;
   width: 200px;
   height: 200px;
   border-radius: var(--radius-lg);
@@ -830,7 +831,6 @@ tr {
   background: var(--background-light);
   cursor: pointer;
   border: 3px solid dodgerblue;
-  color: var(--paper);
   font-weight: var(--font-weight);
   transition: 0.3s;
 }
@@ -902,6 +902,17 @@ tr {
 .ticket-btn:hover {
   background-color: var(--action);
   cursor: pointer;
+}
+.icon-attribute {
+  display: flex;
+  flex-direction: column;
+  margin-top: var(--space-xxl);
+}
+.icon-attribute a {
+  color: var(--action);
+}
+.icon-attribute a:hover {
+  color: var(--surface);
 }
 
 /*--|| FOOTER ---------------------------*/
