@@ -40,6 +40,7 @@
   --space-lg: 1.5rem;
   --space-xl: 2rem;
   --space-xxl: 3rem;
+  --padding-xxl: 6.25rem;
 
   /* SIZING & MEASURE */
   --measure: 68ch;
@@ -196,7 +197,7 @@ a:focus-visible {
   width: 100%;
   height: auto;
   justify-content: center;
-  padding-bottom: 100px;
+  padding-bottom: var(--padding-xxl);
   background: var(--background-light);
 }
 .hero-forums {
@@ -221,14 +222,14 @@ a:focus-visible {
   max-width: 600px;
   margin-right: 75px;
   height: auto;
-  font-size: 2rem;
+  font-size: var(--size-h2);
   text-shadow: 0 0 50px #0b2027bf;
 }
 .hero-left-text-wrap h2,
 p {
   padding: 0;
   margin: 0;
-  margin-top: 5px;
+  margin-top: var(--space-xs);
 }
 .bookcase-button-wrap {
   display: flex;
@@ -276,8 +277,8 @@ p {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding-top: 100px;
-  padding-bottom: 100px;
+  padding-top: var(--padding-xxl);
+  padding-bottom: var(--padding-xxl);
   gap: var(--space-lg);
   font-size: var(--title);
 }
@@ -351,8 +352,8 @@ p {
   flex-direction: column;
   width: 100%;
   height: auto;
-  padding-top: 100px;
-  padding-bottom: 100px;
+  padding-top: var(--padding-xxl);
+  padding-bottom: var(--padding-xxl);
   background: radial-gradient(circle at top right, var(--action), #205262);
   justify-content: center;
   align-items: center;
@@ -371,7 +372,7 @@ p {
   width: 50%;
   height: auto;
   justify-content: right;
-  padding-right: 50px;
+  padding-right: var(--space-xxl);
 }
 .new-release-cover {
   display: block;
@@ -404,8 +405,8 @@ p {
   width: 100%;
   height: auto;
   background-color: var(--surface);
-  padding-top: 100px;
-  padding-bottom: 100px;
+  padding-top: var(--padding-xxl);
+  padding-bottom: var(--padding-xxl);
   justify-content: center;
   align-items: center;
 }
@@ -420,7 +421,7 @@ p {
 .trending-table td,
 th {
   flex: 0 0 auto;
-  padding: 30px;
+  padding: var(--space-xl);
   border: none;
 }
 .trending-table tr:nth-child(odd) {
@@ -442,8 +443,8 @@ th {
   width: 100%;
   height: auto;
   background: var(--background-light);
-  padding-top: 100px;
-  padding-bottom: 100px;
+  padding-top: var(--padding-xxl);
+  padding-bottom: var(--padding-xxl);
   justify-content: center;
   align-items: center;
 }
@@ -465,7 +466,7 @@ th {
   width: 100%;
   height: auto;
   background: var(--background-dark);
-  padding-top: 100px;
+  padding-top: var(--padding-xxl);
   padding-bottom: 120px;
   justify-content: center;
   align-items: center;
@@ -512,12 +513,12 @@ figcaption {
   display: flex;
   width: 100%;
   max-width: 300px;
-  height: 50px;
+  height: var(--space-xxl);
 }
 .search-field {
   display: block;
   width: 200px;
-  height: 50px;
+  height: var(--space-xxl);
   background-color: var(--paper);
   border: 1px solid var(--surface);
   border-top-left-radius: var(--radius-sm);
@@ -526,7 +527,7 @@ figcaption {
 .search-btn {
   display: flex;
   width: 100px;
-  height: 50px;
+  height: var(--space-xxl);
   background-color: var(--dark);
   align-items: center;
   justify-content: center;
@@ -557,8 +558,8 @@ figcaption {
 }
 .forum-table h2,
 h3 {
-  margin-top: 10px;
-  margin-bottom: 10px;
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-md);
 }
 .forum-table,
 .forum-table th,
@@ -569,7 +570,7 @@ h3 {
 th,
 tr {
   flex: 0 0 auto;
-  padding: 10px;
+  padding: var(--space-md);
   border: none;
 }
 .forum-table th {
@@ -609,7 +610,7 @@ tr {
 .login-heading {
   display: flex;
   width: 100%;
-  height: 50px;
+  height: var(--space-xxl);
   border-bottom: 1px solid var(--brand);
   align-items: center;
   margin-bottom: var(--space-mlg);
@@ -628,7 +629,7 @@ tr {
 .login-input {
   display: flex;
   width: 300px;
-  height: 50px;
+  height: var(--space-xxl);
   background-color: var(--surface);
   border: 1px solid var(--brand);
   border-radius: var(--radius-sm);
@@ -675,7 +676,7 @@ tr {
 .sign-in-btn {
   display: flex;
   width: 300px;
-  height: 50px;
+  height: var(--space-xxl);
   background-color: var(--brand);
   border-radius: var(--radius-md);
   align-items: center;
@@ -709,8 +710,8 @@ tr {
 }
 .login-hr-mid {
   padding-bottom: 2px;
-  margin-left: 5px;
-  margin-right: 5px;
+  margin-left: var(--space-xxs);
+  margin-right: var(--space-xxs);
   font-size: var(--size-caption);
 }
 .login-hr-right {
@@ -722,7 +723,7 @@ tr {
 .google-login {
   display: flex;
   width: 300px;
-  height: 50px;
+  height: var(--space-xxl);
   background-color: var(--surface);
   border-radius: var(--radius-md);
   align-items: center;
@@ -744,7 +745,7 @@ tr {
   width: 100%;
   height: auto;
   background-color: #242424;
-  padding: 10px;
+  padding: var(--space-md);
 }
 .book-grid {
   display: grid;
@@ -800,8 +801,8 @@ tr {
   justify-content: center;
   align-items: center;
   font-weight: var(--font-weight);
-  margin-top: 100px;
-  margin-bottom: 50px;
+  margin-top: var(--padding-xxl);
+  margin-bottom: var(--space-xxl);
 }
 .contact-card-wrap {
   display: flex;
@@ -844,7 +845,7 @@ tr {
   height: auto;
   align-items: center;
   justify-content: center;
-  font-size: 1rem;
+  font-size: var(--size-base);
 }
 .faq-heading {
   display: flex;
@@ -854,11 +855,11 @@ tr {
   background-color: rgb(255, 255, 255, 0.2);
   border-radius: var(--radius-mlg);
   font-size: var(--size-base);
-  padding: 10px;
+  padding: var(--space-md);
 }
 .faq-paragraph {
   font-weight: normal;
-  padding: 10px;
+  padding: var(--space-md);
   font-size: var(--size-base);
 }
 .ticket {
@@ -886,7 +887,7 @@ tr {
 .ticket-btn {
   display: flex;
   width: 300px;
-  height: 50px;
+  height: var(--space-xxl);
   background-color: var(--brand);
   border-radius: var(--radius-md);
   align-items: center;
@@ -945,7 +946,7 @@ footer {
   height: 400px;
   align-items: center;
   justify-content: center;
-  padding-right: 100px;
+  padding-right: var(--padding-xxl);
 }
 .footer-top-left-logo {
   display: flex;
@@ -970,7 +971,7 @@ footer {
   width: 300px;
   height: auto;
   text-align: center;
-  font-weight: 600;
+  font-weight: var(--font-weight);
   line-height: var(--space-mlg);
 }
 .footer-top-mid {
@@ -979,7 +980,7 @@ footer {
   width: 40%;
   height: 300px;
   gap: var(--space-mlg);
-  padding-top: 20px;
+  padding-top: var(--space-mlg);
 }
 .footer-top-mid a {
   color: var(--brand);
@@ -1012,7 +1013,7 @@ footer {
 .footer-links-heading {
   display: flex;
   width: 100%;
-  height: 46px;
+  height: var(--space-xxl);
   color: var(--brand);
   border-bottom: 1px solid var(--brand);
   margin-bottom: 10px;
@@ -1025,15 +1026,15 @@ footer {
   color: var(--brand);
   align-items: center;
   margin-bottom: 0;
-  padding-left: 12px;
+  padding-left: var(--space-md);
   font-size: var(--size-h3);
   font-weight: var(--font-weight);
 }
 .top-mid-copyright {
   display: flex;
   width: 100%;
-  height: 30px;
-  margin-top: 50px;
+  height: var(--space-xl);
+  margin-top: var(--space-xxl);
   justify-content: center;
   text-align: center;
   font-size: var(--size-caption);
@@ -1043,7 +1044,7 @@ footer {
   flex-direction: column;
   width: 30%;
   height: 400px;
-  padding-left: 50px;
+  padding-left: var(--space-xxl);
   padding-top: 70px;
   justify-content: center;
 }
@@ -1067,13 +1068,13 @@ footer {
 .news-input {
   display: flex;
   width: 90%;
-  height: 45px;
+  height: var(--space-xxl);
   background-color: #fff;
   border: 1px solid #c4c4c4;
-  border-radius: 4px;
-  padding-left: 10px;
+  border-radius: var(--radius-sm);
+  padding-left: var(--space-md);
   color: #000;
-  margin-top: 5px;
+  margin-top: var(--space-xs);
 }
 .news-btn {
   display: flex;
@@ -1085,9 +1086,9 @@ footer {
   justify-content: center;
   align-items: center;
   color: #ffffff;
-  font-size: 18px;
+  font-size: var(--size-h3);
   font-weight: bold;
-  margin-top: 10px;
+  margin-top: var(--space-md);
   transition: 0.3s;
 }
 a.news-btn {
@@ -1183,7 +1184,7 @@ input:disabled {
   .login-btn {
     display: flex;
     width: 150px;
-    height: 50px;
+    height: var(--space-xxl);
     border: 1px solid var(--paper);
     border-radius: var(--radius-sm);
     color: var(--paper);
@@ -1223,7 +1224,7 @@ input:disabled {
     width: 100%;
     height: auto;
     justify-content: center;
-    padding-bottom: 100px;
+    padding-bottom: var(--padding-xxl);
   }
   .hero-forums {
     display: flex;
@@ -1233,12 +1234,12 @@ input:disabled {
   }
   .hero-left {
     width: 100%;
-    padding: 20px;
+    padding: var(--space-mlg);
   }
   .hero-left-text-wrap {
     width: 100%;
     height: auto;
-    font-size: 1rem;
+    font-size: var(--size-base);
   }
   .bookcase-button-wrap {
     display: flex;
@@ -1250,7 +1251,7 @@ input:disabled {
   }
 
   .section01 {
-    padding: 10px;
+    padding: var(--space-mlg);
     align-items: center;
   }
   .section01 h2 {
@@ -1264,10 +1265,10 @@ input:disabled {
   }
 
   .section02 {
-    padding-top: 30px;
-    padding-bottom: 50px;
-    padding-left: 10px;
-    padding-right: 10px;
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-xxl);
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
   }
   .section02 h2,
   h3 {
@@ -1301,7 +1302,7 @@ input:disabled {
     width: auto;
   }
   .section03 {
-    padding-top: 50px;
+    padding-top: var(--space-xxl);
   }
   .section03 h2 {
     font-size: var(--size-h3);
@@ -1319,8 +1320,8 @@ input:disabled {
   }
 
   .section05 {
-    padding-top: 50px;
-    padding-bottom: 100px;
+    padding-top: var(--space-xxl);
+    padding-bottom: var(--padding-xxl);
   }
   .section05-img {
     width: 100%;
@@ -1335,7 +1336,7 @@ input:disabled {
     width: 100%;
     height: auto;
     justify-content: center;
-    padding-top: 30px;
+    padding-top: var(--space-xl);
   }
   .footer-top {
     width: 100%;
@@ -1358,15 +1359,15 @@ input:disabled {
 
   .top-mid-copyright {
     height: auto;
-    margin-top: 10px;
+    margin-top: var(--space-md);
     font-size: 0.8rem;
   }
   .footer-top-right {
     width: 100%;
     height: auto;
     padding: 0;
-    margin-top: 20px;
-    margin-bottom: 20px;
+    margin-top: var(--space-mlg);
+    margin-bottom: var(--space-mlg);
   }
   .fieldset-news {
     width: 100%;
@@ -1410,12 +1411,12 @@ input:disabled {
     display: flex;
     width: 100%;
     max-width: 300px;
-    height: 50px;
+    height: var(--space-xxl);
   }
   .search-field {
     display: block;
     width: 200px;
-    height: 50px;
+    height: var(--space-xxl);
     background-color: var(--paper);
     border: 1px solid var(--surface);
     border-top-left-radius: var(--radius-sm);
@@ -1424,7 +1425,7 @@ input:disabled {
   .search-btn {
     display: flex;
     width: 100px;
-    height: 50px;
+    height: var(--space-xxl);
     background-color: var(--dark);
     align-items: center;
     justify-content: center;
@@ -1470,6 +1471,42 @@ input:disabled {
   .hero-left-text-wrap {
     margin-right: 0;
     align-items: center;
+  }
+  /*--|| CONTACT --------------------------*/
+  .contact-card-wrap {
+    flex-direction: column;
+    width: 100%;
+  }
+  .contact-card {
+    width: 90%;
+    max-width: 400px;
+    height: 200px;
+  }
+  .faq-wrapper {
+    width: 90%;
+  }
+  .contact-heading {
+    text-align: center;
+  }
+  .contact-h2 {
+    text-align: center;
+  }
+  .ticket {
+    width: 95%;
+    align-items: center;
+  }
+  .ticket-input {
+    width: 95%;
+  }
+  .ticket-textarea {
+    height: 125px;
+  }
+  .ticket-btn {
+    width: 95%;
+  }
+  .icon-attribute {
+    width: 90%;
+    gap: var(--space-md);
   }
 }
 
