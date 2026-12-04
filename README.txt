@@ -2,11 +2,22 @@ GIT 337 FINAL CAPSTONE DOCUMENTATION
 
 Authored by Steven Plomedahl
 
+This is a 7-page website for a e-book seller and digital book repository. The pages include:
+    1.  Home / index.html - sections include the Hero section with tagline and links to "My Books" and "Shop"; Top Genres this Month;
+        New this Month; Trending Now; an SVG graphic of books read in the past 5 months; Reader of the Month; and a footer section with company name, contact info, links, and a section for subscribing to the newsletter.
+    2.  Books / mybooks.html - here is where users can browse, use, and download their purchased e-books.
+    3.  Audiobooks / audiobooks.html - here users can browse, use, and download their purchased audiobooks.
+    4.  Community / community-forums.html - A forum, or message board, where book lovers can communicate with each other.
+    5.  Contact / contact.html - contact information, FAQs, and a form to submit a message to the support team.
+    6.  Sign in / login.html - here a user can sign in to their account.
+    7.  Register / register.html - registration page.
 
+This website uses HTML, CSS and JavaScript.
+The HTML is semantic and validated.
 
+Github repository: https://github.com/splomeda/GIT-337_Module_7_Deliverable
 
-
-
+Published site: https://splomeda.github.io/GIT-337_Module_7_Deliverable/index.html
 
 Image sources:
 
@@ -63,18 +74,3 @@ AI Disclosure:
     -> "Step beyond the veil into realms of magic and adventure."
 2.  Asked Gemini "can you tell me why the menu button doesn't stay anchored at the top when it is toggled open?" I could not figure this
     one out. Gemini said to change display to display: contents.
-
-
-
-This is a concise evidence template, not a website starter.
-
-1. Build the three- or four-page capstone in your own GitHub repository.
-2. Replace every bracketed prompt in capstone-evidence.html.
-3. Add only the table rows needed to cover the requirements and three findings.
-4. Insert two or three labeled screenshots.
-5. Export the completed page as one PDF.
-6. Click every URL in the PDF before submitting it to Canvas.
-
-For the Practice checkpoint, complete Sections 1–4 with a working draft, three findings, and at least one repair/retest.
-For the final Deliverable, revise all six sections and include the final URLs and results.
-
